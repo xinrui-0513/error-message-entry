@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/xinrui-0513/error-message-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/xinrui-0513/error-message-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
-> **Error 404: Motivation not found — please try turning yourself off and on again, preferably after coffee.**
+> **Error 503: Social battery unavailable — please try small talk again after a full night of sleep.**
 
-An entry for the make.fun bounty **“Funniest Error Message for Real Life Wins”** — one sentence, at most 25 words, with a realistic error code.
+An entry for the make.fun bounty **“Funniest Error Message for Real Life Wins”** — one sentence, at most 25 words, with a realistic error code. Revised version, submitted after the round-2 result.
 
 ## The line
 
 | | |
 |---|---|
-| **Characters** | 104 / 180 |
+| **Characters** | 96 / 180 |
 | **Words** | 17 / 25 |
 | **Entry fee** | Free |
 | **Prize** | $2 |

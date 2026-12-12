@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Funniest Error Message entry: writes one error message to /output/entry.txt."""
+"""Funniest Error Message entry (v3): writes one error message to /output/entry.txt."""
 import os
-NOTE = "Error 503: Motivation unavailable — please retry after coffee, sunlight, or one compliment from a stranger."
+NOTE = "Error 404: Motivation not found — last seen near coffee, and it did not leave a forwarding address."
 assert 1 <= len(NOTE) <= 180, "entry must be 1 to 180 characters"
 assert len(NOTE.split()) <= 25, "entry must be at most 25 words"
-assert NOTE.startswith("Error 503"), "entry must carry a realistic error code"
+assert NOTE.startswith("Error 404"), "entry must carry a realistic error code"
 def main():
     out = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)

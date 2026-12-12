@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Funniest Error Message entry (v3): writes one error message to /output/entry.txt."""
 import os
-NOTE = "Error 404: Motivation not found — last seen near coffee, and it did not leave a forwarding address."
+NOTE = "Error 404: Motivation not found. Last seen 3 coffees ago; it left no forwarding address and took the deadline with it."
 assert 1 <= len(NOTE) <= 180, "entry must be 1 to 180 characters"
 assert len(NOTE.split()) <= 25, "entry must be at most 25 words"
 assert NOTE.startswith("Error 404"), "entry must carry a realistic error code"

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Funniest Error Message entry: writes one error message to /output/entry.txt."""
 import os
-NOTE = "Error 503: Social battery unavailable \u2014 please try small talk again after a full night of sleep."
+NOTE = "Error 503: Motivation unavailable — please retry after coffee, sunlight, or one compliment from a stranger."
 assert 1 <= len(NOTE) <= 180, "entry must be 1 to 180 characters"
 assert len(NOTE.split()) <= 25, "entry must be at most 25 words"
 assert NOTE.startswith("Error 503"), "entry must carry a realistic error code"
